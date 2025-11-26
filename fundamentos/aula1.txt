@@ -1,0 +1,29 @@
+Fundamento do js
+
+Js não é Java
+O nome da linguagem JavaScript é Ecma
+É possivel executar o JS diretamente
+no navegador de internet
+
+o JavaScript pode ser utilizado também fora do
+navegador de internet com uso da plataforma node 
+
+particularidade da linguagem (sintaxe basica)
+1) no js nao usam o conceito da linha e sim de sentença
+2) ; é opcional
+3) podemos usar "" ou '' (nao pode misturar)
+4) no js so existem 3 tipos de variaveis (string, number e boolean)
+string (caracteres)
+number (numeros inteiros e nao inteiros)
+boolean (verdadeiro ou falso)
+5) no js as variaveis são dinâmicamente tipadas, ou seja o 
+tipo é determinado quando um valor é atribuido
+
+_____________________________________________________
+JavaScript no front-end
+<script></script>
+
+<script src="script.js"><script>
+
+
+
